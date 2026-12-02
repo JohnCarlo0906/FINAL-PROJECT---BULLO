@@ -11,11 +11,40 @@
 <body>
 
     <header>
-        
+        <div class="header-inner">
+            <a href="#page-home" class="brand">☁️ John Carlo</a>
+
+            <nav>
+                <a href="#page-home">Home</a>
+                <a href="#page-about">About</a>
+                <a href="#page-projects">Projects</a>
+                <a href="#page-gallery">Gallery</a>
+                <a href="#page-contact">Contact</a>
+            </nav>
+        </div>
     </header>
 
     <main>
-        <section id="page-home"></section>
+        <!-- HOME -->
+        <section id="page-home">
+            <div class="home-layout">
+                <div class="home-intro">
+                    <h1>Hi, I'm John Carlo! ☁️</h1>
+                    <p class="hero-subtitle">Cavite State University - Silang Campus • BSIT 1st Year</p>
+                    <p>
+                        Welcome to my portfolio. I build software with Visual Studio C# and create clean web interfaces with soft, minimalist layouts. I also illustrate digital chibi art!
+                    </p>
+
+                    <a href="#page-projects" class="btn">View Projects 💻</a>
+                    <a href="#page-gallery" class="btn btn-secondary">Art Gallery 🎨</a>
+                </div>
+
+                <div class="mascot-group">
+                    <img src="JC.jpg" alt="John Carlo photo" class="mascot-img" onclick="openLightbox('JC.jpg', 'John Carlo')">
+                    <img src="CINNAMO.gif" alt="Cinnamoroll animation" class="mascot-img" onclick="openLightbox('CINNAMO.gif', 'Cinnamoroll')">
+                </div>
+            </div>
+        </section>
         <section id="page-about"></section>
         <section id="page-projects"></section>
         <section id="page-gallery"></section>
