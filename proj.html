@@ -704,7 +704,29 @@ My friends and I decided to put our artworks together into one illustration, and
     </footer>
 
     <script>
-        
+        function openLightbox(imgSrc, caption) {
+            document.getElementById('lightboxImg').src = imgSrc;
+            document.getElementById('lightboxCaption').textContent = caption;
+            document.getElementById('artLightbox').style.display = 'flex';
+        }
+
+        function closeLightbox() {
+            document.getElementById('artLightbox').style.display = 'none';
+        }
+
+        function copyEmail() {
+            var emailText = document.getElementById('myEmail').textContent;
+            var btn = document.getElementById('copyEmailBtn');
+            var status = document.getElementById('copyStatus');
+
+            navigator.clipboard.writeText(emailText).then(function() {
+                btn.textContent = 'Copied!';
+                status.style.display = 'block';
+                setTimeout(function() {
+                    btn.textContent = 'Copy My Email Address';
+                }, 2000);
+            });
+        }
     </script>
 </body>
 </html>
