@@ -5,7 +5,134 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>John Carlo Bullo</title>
     <style>
-        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #dceefb;
+            color: #2b3a4a;
+            line-height: 1.6;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: #ffffff;
+            border-bottom: 2px solid #b5d6f5;
+            padding: 15px 20px;
+        }
+
+        .header-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .brand {
+            text-decoration: none;
+            color: #2b3a4a;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        nav {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #4a607a;
+            font-size: 14px;
+            font-weight: bold;
+            padding: 6px 10px;
+            border: 1px solid transparent;
+        }
+
+        nav a:hover {
+            background-color: #edf6fd;
+            border: 1px solid #b5d6f5;
+        }
+
+        nav a:active {
+            background-color: #d2e8f9;
+        }
+
+        /* Main Container */
+        main {
+            max-width: 900px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            border: 2px solid #b5d6f5;
+            padding: 25px;
+        }
+
+        section {
+            padding-bottom: 25px;
+            margin-bottom: 25px;
+            border-bottom: 1px solid #d0e3f7;
+        }
+
+        section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        h1, h2, h3 {
+            color: #2b3a4a;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 12px;
+            font-size: 15px;
+            color: #4a607a;
+        }
+
+        /* Home Section */
+        .home-layout {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .home-intro {
+            max-width: 500px;
+        }
+
+        .hero-subtitle {
+            font-size: 14px;
+            color: #5c738e;
+            font-style: italic;
+        }
+
+        .mascot-group {
+            display: flex;
+            gap: 10px;
+        }
+
+        .mascot-img {
+            width: 135px;
+            height: 135px;
+            object-fit: cover;
+            border: 2px solid #b5d6f5;
+            cursor: pointer;
+        }
+
+        .mascot-img:hover {
+            border-color: #70b8dc;
+        }
     </style>
 </head>
 <body>
