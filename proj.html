@@ -77,7 +77,7 @@
                     <span class="badge badge-pink">Web / JS</span>
                     <h3>Cinnamoroll Task Board</h3>
                     <p>A minimal web task manager featuring soft pastel styling and clean interactions.</p>
-                    <a href="portko.html" class="link-btn">VIEW DESIGN</a>
+                    <a href="proj.html" class="link-btn">VIEW DESIGN</a>
                 </div>
             </div>
 
@@ -118,9 +118,51 @@
                 </div>
             </div>
         </section>
-        <section id="page-gallery"></section>
+        <section id="page-gallery">
+            <h2>Digital Art Gallery 🎨</h2>
+            <p>Original chibi illustrations and collaborative art. Click any artwork to inspect it full-size!</p>
+            <a href="https://www.instagram.com/milkyro_/" target="_blank" rel="noopener noreferrer" class="link-btn">@milkyro_</a>
+
+            <div class="two-col-grid">
+                <!-- Artwork 1 -->
+                <div class="simple-card">
+                    <img src="mikiro.jpg" alt="Chibi character under pink umbrella with snail" class="art-thumb" onclick="openLightbox('mikiro.jpg', 'Rainy Day Chibi')">
+                    <h3>Rainy Day Chibi</h3>
+                    <p>First Post • Rainy Season</p>
+                    <a href="https://www.instagram.com/p/DZjk-EHT1bR/" target="_blank" rel="noopener noreferrer" class="link-btn">Instagram Post</a>
+                    <p class="art-caption">(⸝⸝๑﹏๑⸝⸝)
+🩵☁️
+For my very first post, I wanted to share a drawing inspired by the rainy season. There’s something comforting about rainy days, so I decided to draw myself with the rain.
+
+I’m still a beginner artist exploring different styles, learning new things, and improving one drawing at a time. This account will be my little space to share my artworks, progress, and creative journey.
+
+Thank you for stopping by my tiny universe. I hope you’ll enjoy watching me grow as an artist. 💖
+
+Tips, suggestions, and constructive feedback are always welcome! 🩵☁️</p>
+                </div>
+
+                
+                <div class="simple-card">
+                    <img src="GROUP.jpg" alt="Friends collaboration digital artwork" class="art-thumb" onclick="openLightbox('GROUP.jpg', 'Friends Collab Illustration')">
+                    <h3>Friends Collab Illustration</h3>
+                    <p>Collaboration • Tiny Universe</p>
+                    <a href="https://www.instagram.com/p/Dam8pVME5Hq/?img_index=1" target="_blank" rel="noopener noreferrer" class="link-btn">Instagram Post</a>
+                    <p class="art-caption">₍^. .^₎⟆
+My friends and I decided to put our artworks together into one illustration, and this is the final result! It was such a fun experience seeing everyone’s creativity shine on one image. I’m really happy to have shared this little project with such talented friends. Thank you for being part of my tiny universe. 🩵🤍☁️</p>
+                </div>
+            </div>
+        </section>
         <section id="page-contact"></section>
     </main>
+
+    
+    <div id="artLightbox" class="lightbox" onclick="closeLightbox()">
+        <div class="lightbox-content" onclick="event.stopPropagation()">
+            <img id="lightboxImg" src="" alt="Expanded artwork" class="lightbox-img">
+            <h3 id="lightboxCaption"></h3>
+            <button type="button" class="btn btn-secondary" onclick="closeLightbox()">Close</button>
+        </div>
+    </div>
 
     <footer>
         <p>☁️ John Carlo Bullo • Built with HTML, CSS &amp; JavaScript</p>
